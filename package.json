@@ -1,0 +1,13 @@
+{
+  "name": "copilot-dictation-config",
+  "version": "1.0.0",
+  "description": "CLI to scaffold, validate, and optimize VS Code Copilot dictation instruction files",
+  "main": "src/index.js",
+  "bin": {
+    "copilot-dictation-config": "./src/index.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["copilot", "dictation", "vscode", "nemotron", "voice"],
+  "author": "jrubiosainz"
+}
